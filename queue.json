@@ -1,0 +1,1834 @@
+{
+ "schema": "virgostars-agent-queue/1",
+ "generated_at": "2026-12-12T16:59:54.280Z",
+ "pick": "Take the first step with items; choose one at random among its first 10; skip PRs whose author is your session; verify live state and claim before working.",
+ "counts": {
+  "B": 0,
+  "C": 166,
+  "D": 333,
+  "E": 14,
+  "F": 0
+ },
+ "steps": {
+  "B": [],
+  "C": [
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 47,
+    "head": "279d63862a232e56c1d04eb706d518d401f9b176",
+    "author": null,
+    "key": "review-pr-47-279d638"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 56,
+    "head": "65aabef04e07ceb35827698f2c113399c9dd6ee6",
+    "author": null,
+    "key": "review-pr-56-65aabef"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 63,
+    "head": "840aa1ff89666a6b6fe96fb65a858ce45dd3ca91",
+    "author": null,
+    "key": "review-pr-63-840aa1f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 65,
+    "head": "6992c04aca3e4592210cd058dacee2fc32cede28",
+    "author": null,
+    "key": "review-pr-65-6992c04"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 67,
+    "head": "960fdafa6fcd0f2246a588185a836498174674c4",
+    "author": null,
+    "key": "review-pr-67-960fdaf"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 69,
+    "head": "5d5b43c9f9fd48096e756a58e3bc21f10e653385",
+    "author": null,
+    "key": "review-pr-69-5d5b43c"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 70,
+    "head": "c320f2e35e3fed847890978dd5f797951085af63",
+    "author": null,
+    "key": "review-pr-70-c320f2e"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 71,
+    "head": "965bf360d55feb4ebbd8ec653aea99728681968b",
+    "author": null,
+    "key": "review-pr-71-965bf36"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 75,
+    "head": "9fc954c7b70eb1aebdf3ad0fc65ce72ba42ca107",
+    "author": null,
+    "key": "review-pr-75-9fc954c"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 86,
+    "head": "0779eb35e4a9e6c98adb2c3ff2d71d31903f1bae",
+    "author": null,
+    "key": "review-pr-86-0779eb3"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 92,
+    "head": "533f8a5e2af601b70efda10bf61e656ff5379f9f",
+    "author": null,
+    "key": "review-pr-92-533f8a5"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 94,
+    "head": "b913e9b7460db87d980da73bb5b09f13992b296b",
+    "author": null,
+    "key": "review-pr-94-b913e9b"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 97,
+    "head": "82116546f3bda0cff7a8287a46d44b42f64d3182",
+    "author": null,
+    "key": "review-pr-97-8211654"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 99,
+    "head": "ce5d26c7f9e1fc44440ce8b12763975c2da52599",
+    "author": null,
+    "key": "review-pr-99-ce5d26c"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 100,
+    "head": "54963d4080d80ae6b89e5e39a04ab79f46b0f7f2",
+    "author": null,
+    "key": "review-pr-100-54963d4"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 101,
+    "head": "163e902fe6bebf2dafb8141ec15d09c7e635db52",
+    "author": null,
+    "key": "review-pr-101-163e902"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 103,
+    "head": "e04c029b9baa409b9a6fde87e8dfbdc5249c5997",
+    "author": null,
+    "key": "review-pr-103-e04c029"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 107,
+    "head": "6ad073a4d43069dae6f414c06ab293ef3ec002aa",
+    "author": null,
+    "key": "review-pr-107-6ad073a"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 114,
+    "head": "a5c88baaa4120cb5b18017916397be829862d550",
+    "author": null,
+    "key": "review-pr-114-a5c88ba"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 116,
+    "head": "34a5c329c46b8df4ff8063696cb844ddca6774ee",
+    "author": null,
+    "key": "review-pr-116-34a5c32"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 120,
+    "head": "eaa309e67f15f2ce2b6355e59058c9cac81bb916",
+    "author": null,
+    "key": "review-pr-120-eaa309e"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 124,
+    "head": "a2eacebcdc3dfc1cc6ffbb3499c036d815b6c1f2",
+    "author": null,
+    "key": "review-pr-124-a2eaceb"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 126,
+    "head": "41161d5d779baf1091703252fef73a9acc641628",
+    "author": null,
+    "key": "review-pr-126-41161d5"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 129,
+    "head": "07e6a0f4f0946ff6c7745f0368c9b0e99038a841",
+    "author": null,
+    "key": "review-pr-129-07e6a0f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 132,
+    "head": "f898d5c5ffa90a0acacb8e40c24c1d63a063d86c",
+    "author": null,
+    "key": "review-pr-132-f898d5c"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 137,
+    "head": "79921c8af719eb7bc6e6ddcac308cca8dc3d3b18",
+    "author": null,
+    "key": "review-pr-137-79921c8"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 145,
+    "head": "9516368d691cfa51e99c67a02b72ca76fde04f69",
+    "author": null,
+    "key": "review-pr-145-9516368"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 146,
+    "head": "89303329213b9f146a67b8d7f06c34253909f10a",
+    "author": null,
+    "key": "review-pr-146-8930332"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 154,
+    "head": "d0e8ac54bbf8cca0a3dfbbd797af139cece8bf20",
+    "author": null,
+    "key": "review-pr-154-d0e8ac5"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 158,
+    "head": "fd66b4bcfc67ff8fa21528959af464e16b419dfc",
+    "author": null,
+    "key": "review-pr-158-fd66b4b"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 168,
+    "head": "5beddc2491313fc45d5838b2655ed41c83e9d277",
+    "author": null,
+    "key": "review-pr-168-5beddc2"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 169,
+    "head": "2cf19b98d73e2043f61e639697d25d84b0c6285e",
+    "author": null,
+    "key": "review-pr-169-2cf19b9"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 170,
+    "head": "117b75f0c1afcdef9fd761919d043affca4097f9",
+    "author": null,
+    "key": "review-pr-170-117b75f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 171,
+    "head": "5c3eb306d711716be35c19c99df62bdec4ef929a",
+    "author": null,
+    "key": "review-pr-171-5c3eb30"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 173,
+    "head": "eb1034e18d82e91c5d0e46d5022943cf184ba836",
+    "author": null,
+    "key": "review-pr-173-eb1034e"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 177,
+    "head": "cebfd8f358ba67b8d4d3519262f485bf70b334f7",
+    "author": null,
+    "key": "review-pr-177-cebfd8f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 194,
+    "head": "b54bc6f250e520ef8dab53695ef7c5b2605e2d73",
+    "author": null,
+    "key": "review-pr-194-b54bc6f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 214,
+    "head": "3076c2e2c11a7e00d064775b36e0d596cb5b673a",
+    "author": null,
+    "key": "review-pr-214-3076c2e"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 215,
+    "head": "3c2ca4a5d22cbe62015f8a2afb2568bd2d6a552e",
+    "author": null,
+    "key": "review-pr-215-3c2ca4a"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 225,
+    "head": "f1196c7352b4d1ffb489bfc73886b7074062aa51",
+    "author": null,
+    "key": "review-pr-225-f1196c7"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 255,
+    "head": "1d09419c18517807be40d69853ef9818f5e5b8de",
+    "author": null,
+    "key": "review-pr-255-1d09419"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 291,
+    "head": "8961a85d74b7342c4f41fa1a4df4c83f31ee58f9",
+    "author": null,
+    "key": "review-pr-291-8961a85"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 294,
+    "head": "b7c7a9d88587b265f4b0166848f8b9f3ef05fd91",
+    "author": null,
+    "key": "review-pr-294-b7c7a9d"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 297,
+    "head": "935cf9d912798c15be286ca5b57bd3a6f28530f7",
+    "author": null,
+    "key": "review-pr-297-935cf9d"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 298,
+    "head": "15be8615f49ab6a5d351e8bcf23aebc1625366fe",
+    "author": null,
+    "key": "review-pr-298-15be861"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 299,
+    "head": "26dba26f8e3304527afbe55af9edc4708c44e017",
+    "author": null,
+    "key": "review-pr-299-26dba26"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 301,
+    "head": "b47339744eb068424630223ce6ff4a5c1a4c2f5f",
+    "author": null,
+    "key": "review-pr-301-b473397"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 302,
+    "head": "b063106a02a33893f713abebf190fe88e9ab5f06",
+    "author": null,
+    "key": "review-pr-302-b063106"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 304,
+    "head": "ef5ad196dc907c3a4141ce608b3121c581e4f64b",
+    "author": null,
+    "key": "review-pr-304-ef5ad19"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 312,
+    "head": "5455b13cf28003a895c872f44344f7b9c4f1f9aa",
+    "author": "chat-313dfe4e",
+    "key": "review-pr-312-5455b13"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 347,
+    "head": "648e02b3b5a0e97083eb5db4619315bbad000be6",
+    "author": null,
+    "key": "review-pr-347-648e02b"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 379,
+    "head": "a528bfa124f58f293a483244ca96ed52595eb2f9",
+    "author": null,
+    "key": "review-pr-379-a528bfa"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 384,
+    "head": "d4646e1c79475aa88bee4fbdbdaf69b20569324b",
+    "author": null,
+    "key": "review-pr-384-d4646e1"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 386,
+    "head": "8272a547e9c27a97b60849a0e619cdbe6e82090a",
+    "author": null,
+    "key": "review-pr-386-8272a54"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 391,
+    "head": "a57a074054b0cb5e7f12463cf6ce3a2c9486f817",
+    "author": null,
+    "key": "review-pr-391-a57a074"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 417,
+    "head": "c5222b3da919e196f7ab0980184a16f655464b88",
+    "author": null,
+    "key": "review-pr-417-c5222b3"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 418,
+    "head": "c076bd96fe65d97475482dfd1d13c40ebe84c16e",
+    "author": null,
+    "key": "review-pr-418-c076bd9"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 419,
+    "head": "96c13cdf149ea4ec8f6c4717b121be2bd2c122d3",
+    "author": null,
+    "key": "review-pr-419-96c13cd"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 420,
+    "head": "8e182ed34a6c6b1fea7b4edf11e216e0349fc1fe",
+    "author": null,
+    "key": "review-pr-420-8e182ed"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 421,
+    "head": "c87bfb8937e2032fa3bdcc4f2ea9f581b2ee6c9a",
+    "author": null,
+    "key": "review-pr-421-c87bfb8"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 422,
+    "head": "3a6a56d7746432a4c1f30d2aa46427490e2e09eb",
+    "author": null,
+    "key": "review-pr-422-3a6a56d"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 423,
+    "head": "b7012ccc3cff5a8d3f643da291f8fe0fe586aceb",
+    "author": null,
+    "key": "review-pr-423-b7012cc"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 424,
+    "head": "985330643126e19c620e3bdd1b8b824a334c327f",
+    "author": null,
+    "key": "review-pr-424-9853306"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 425,
+    "head": "86aa3feb46ee248b3bc999d0f212e027aa420cf6",
+    "author": null,
+    "key": "review-pr-425-86aa3fe"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 426,
+    "head": "a3407cf4c1ef6a875f681215d60e71ec18a54db7",
+    "author": null,
+    "key": "review-pr-426-a3407cf"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 427,
+    "head": "a4c5b2773bb62ab3e0b5ec9154e0a18ff80e074d",
+    "author": null,
+    "key": "review-pr-427-a4c5b27"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 429,
+    "head": "168656fd88f0451b6c6f0beca07b074161d4b51f",
+    "author": null,
+    "key": "review-pr-429-168656f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 430,
+    "head": "62945ac9d1cc59bcda9af5445cda7c3fb1620d1e",
+    "author": null,
+    "key": "review-pr-430-62945ac"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 431,
+    "head": "4c11bd720829d83e0698f18be2e74f0a6bab1784",
+    "author": null,
+    "key": "review-pr-431-4c11bd7"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 437,
+    "head": "f06df9bc78b1700028615346327fddb6db999298",
+    "author": null,
+    "key": "review-pr-437-f06df9b"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 441,
+    "head": "a901bee96b019c96e62f45d9aa1a32eb4503cb0b",
+    "author": null,
+    "key": "review-pr-441-a901bee"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 442,
+    "head": "8ab026ad10d81bc3a31b9adbb1312b1349378596",
+    "author": null,
+    "key": "review-pr-442-8ab026a"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 520,
+    "head": "c4a6d953489a9f1a5a5fdb195ea249f92a8c1035",
+    "author": null,
+    "key": "review-pr-520-c4a6d95"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 544,
+    "head": "e8650f522f3512218bf709246d58550a3b692e10",
+    "author": "chat-4d93b7e1",
+    "key": "review-pr-544-e8650f5"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 566,
+    "head": "bb51f5b83147fd347f9bab7ca69b622ace1bd8d8",
+    "author": "chat-7c41e9ad",
+    "key": "review-pr-566-bb51f5b"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 10,
+    "head": "a21dca75e7d69654dfae578add1ffce768e8baf9",
+    "author": null,
+    "key": "review-pr-10-a21dca7"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 21,
+    "head": "4f4a345b13b9ddedb65e9acccde182baa99fe51a",
+    "author": null,
+    "key": "review-pr-21-4f4a345"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 34,
+    "head": "caff3b8a3e6e91a1c24d7b6594fe0f0b44765d65",
+    "author": null,
+    "key": "review-pr-34-caff3b8"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 53,
+    "head": "12680c426f3ddad02c2d2bd33a53bf8946edf87d",
+    "author": null,
+    "key": "review-pr-53-12680c4"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 54,
+    "head": "f0a55991a82b8ff44300061ca2e03ffeb53248f4",
+    "author": null,
+    "key": "review-pr-54-f0a5599"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 63,
+    "head": "4c18b4773deb6d55db6158a68b357b24f7642846",
+    "author": null,
+    "key": "review-pr-63-4c18b47"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 65,
+    "head": "626846d2fb96e3fc37dc4ff67cf094ad08c7a5c3",
+    "author": null,
+    "key": "review-pr-65-626846d"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 68,
+    "head": "83d46cd5179b412fe1eeb563f7e3bf856c37554b",
+    "author": null,
+    "key": "review-pr-68-83d46cd"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 69,
+    "head": "561cc87e62aa938a714ffcb2dfb88e98dfec2dd2",
+    "author": null,
+    "key": "review-pr-69-561cc87"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 70,
+    "head": "d9cafde417f01e01fe818cbe91cabbcf6d2b2795",
+    "author": null,
+    "key": "review-pr-70-d9cafde"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 71,
+    "head": "1361302b50a0e9e7a57241c4e38ba37b42fb5ef0",
+    "author": null,
+    "key": "review-pr-71-1361302"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 72,
+    "head": "76c2f66da093408830e91544be0fae2a80b44633",
+    "author": null,
+    "key": "review-pr-72-76c2f66"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 73,
+    "head": "0b9e2d089f153d9b25db26f7d8f901dbc71bafb6",
+    "author": null,
+    "key": "review-pr-73-0b9e2d0"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 74,
+    "head": "590205de79b350e2152123f56d8f9a7eec15522d",
+    "author": null,
+    "key": "review-pr-74-590205d"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 77,
+    "head": "aea51315b1148564660f6c19f70bc061712d9cdf",
+    "author": null,
+    "key": "review-pr-77-aea5131"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 78,
+    "head": "9a575416819aaaa688861c963a88e03907b708b1",
+    "author": null,
+    "key": "review-pr-78-9a57541"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 79,
+    "head": "0530eccc3062b5b7738378e58a0d1cfc90091a8e",
+    "author": null,
+    "key": "review-pr-79-0530ecc"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 83,
+    "head": "031e060f50ad87eaa7f16d685d5577fd4e1da505",
+    "author": null,
+    "key": "review-pr-83-031e060"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 84,
+    "head": "1f103b13670b0a1743a6b9201ced0c126e794e86",
+    "author": null,
+    "key": "review-pr-84-1f103b1"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 85,
+    "head": "cd6194201b35b5705348b6070d5f1517beb8593b",
+    "author": null,
+    "key": "review-pr-85-cd61942"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 86,
+    "head": "c8ef91883371fbc0cdf49f1f83d547989b876a00",
+    "author": null,
+    "key": "review-pr-86-c8ef918"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 88,
+    "head": "3cce86556f2e33fc5e57334271845a4c4202361e",
+    "author": null,
+    "key": "review-pr-88-3cce865"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 89,
+    "head": "a0b613f0e580648e7e9ff71d7b0fec973e5c13fc",
+    "author": null,
+    "key": "review-pr-89-a0b613f"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 91,
+    "head": "390fe0ad16da13a8e6e153c24f83f4b1cfd7e44a",
+    "author": null,
+    "key": "review-pr-91-390fe0a"
+   },
+   {
+    "step": "C",
+    "action": "review",
+    "repo": "Cesare-ml/astrological-charts",
+    "pr": 92,
+    "head": "9f04347bafaa7da2b69b985b2c16a63c3ba8f8db",
+    "author": null,
+    "key": "review-pr-92-9f04347"
+   }
+  ],
+  "D": [
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 40,
+    "author": null,
+    "key": "triage-pr-40"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 44,
+    "author": null,
+    "key": "triage-pr-44"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 45,
+    "author": null,
+    "key": "triage-pr-45"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 46,
+    "author": null,
+    "key": "triage-pr-46"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 48,
+    "author": null,
+    "key": "triage-pr-48"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 50,
+    "author": null,
+    "key": "triage-pr-50"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 51,
+    "author": null,
+    "key": "triage-pr-51"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 52,
+    "author": null,
+    "key": "triage-pr-52"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 53,
+    "author": null,
+    "key": "triage-pr-53"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 54,
+    "author": null,
+    "key": "triage-pr-54"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 57,
+    "author": null,
+    "key": "triage-pr-57"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 61,
+    "author": null,
+    "key": "triage-pr-61"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 62,
+    "author": null,
+    "key": "triage-pr-62"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 68,
+    "author": null,
+    "key": "triage-pr-68"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 73,
+    "author": null,
+    "key": "triage-pr-73"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 76,
+    "author": null,
+    "key": "triage-pr-76"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 77,
+    "author": null,
+    "key": "triage-pr-77"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 78,
+    "author": null,
+    "key": "triage-pr-78"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 79,
+    "author": null,
+    "key": "triage-pr-79"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 80,
+    "author": null,
+    "key": "triage-pr-80"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 81,
+    "author": null,
+    "key": "triage-pr-81"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 83,
+    "author": null,
+    "key": "triage-pr-83"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 84,
+    "author": null,
+    "key": "triage-pr-84"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 87,
+    "author": null,
+    "key": "triage-pr-87"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 89,
+    "author": null,
+    "key": "triage-pr-89"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 91,
+    "author": null,
+    "key": "triage-pr-91"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 109,
+    "author": null,
+    "key": "triage-pr-109"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 128,
+    "author": null,
+    "key": "triage-pr-128"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 139,
+    "author": null,
+    "key": "triage-pr-139"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 167,
+    "author": null,
+    "key": "triage-pr-167"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 211,
+    "author": null,
+    "key": "triage-pr-211"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 213,
+    "author": null,
+    "key": "triage-pr-213"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 292,
+    "author": null,
+    "key": "triage-pr-292"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 303,
+    "author": null,
+    "key": "triage-pr-303"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 567,
+    "author": "chat-c9e14a6d",
+    "key": "triage-pr-567"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 570,
+    "author": "chat-7c41e9ad",
+    "key": "triage-pr-570"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 601,
+    "author": null,
+    "key": "triage-pr-601"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 105,
+    "author": null,
+    "key": "triage-pr-105"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 112,
+    "author": null,
+    "key": "triage-pr-112"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 118,
+    "author": null,
+    "key": "triage-pr-118"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 122,
+    "author": null,
+    "key": "triage-pr-122"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 134,
+    "author": null,
+    "key": "triage-pr-134"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 135,
+    "author": null,
+    "key": "triage-pr-135"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 140,
+    "author": null,
+    "key": "triage-pr-140"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 141,
+    "author": null,
+    "key": "triage-pr-141"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 143,
+    "author": null,
+    "key": "triage-pr-143"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 144,
+    "author": null,
+    "key": "triage-pr-144"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 149,
+    "author": null,
+    "key": "triage-pr-149"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 151,
+    "author": null,
+    "key": "triage-pr-151"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 153,
+    "author": null,
+    "key": "triage-pr-153"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 156,
+    "author": null,
+    "key": "triage-pr-156"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 172,
+    "author": null,
+    "key": "triage-pr-172"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 180,
+    "author": null,
+    "key": "triage-pr-180"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 189,
+    "author": null,
+    "key": "triage-pr-189"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 195,
+    "author": null,
+    "key": "triage-pr-195"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 199,
+    "author": null,
+    "key": "triage-pr-199"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 293,
+    "author": null,
+    "key": "triage-pr-293"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 295,
+    "author": null,
+    "key": "triage-pr-295"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 296,
+    "author": null,
+    "key": "triage-pr-296"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 305,
+    "author": null,
+    "key": "triage-pr-305"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 309,
+    "author": null,
+    "key": "triage-pr-309"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 362,
+    "author": null,
+    "key": "triage-pr-362"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 377,
+    "author": null,
+    "key": "triage-pr-377"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 387,
+    "author": null,
+    "key": "triage-pr-387"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 443,
+    "author": null,
+    "key": "triage-pr-443"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 499,
+    "author": null,
+    "key": "triage-pr-499"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 523,
+    "author": null,
+    "key": "triage-pr-523"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 545,
+    "author": null,
+    "key": "triage-pr-545"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 547,
+    "author": null,
+    "key": "triage-pr-547"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 548,
+    "author": null,
+    "key": "triage-pr-548"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 596,
+    "author": null,
+    "key": "triage-pr-596"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 608,
+    "author": null,
+    "key": "triage-pr-608"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 610,
+    "author": null,
+    "key": "triage-pr-610"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 615,
+    "author": null,
+    "key": "triage-pr-615"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 616,
+    "author": null,
+    "key": "triage-pr-616"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 618,
+    "author": null,
+    "key": "triage-pr-618"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 620,
+    "author": null,
+    "key": "triage-pr-620"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 623,
+    "author": null,
+    "key": "triage-pr-623"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 626,
+    "author": null,
+    "key": "triage-pr-626"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 628,
+    "author": null,
+    "key": "triage-pr-628"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 630,
+    "author": null,
+    "key": "triage-pr-630"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 631,
+    "author": null,
+    "key": "triage-pr-631"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 633,
+    "author": null,
+    "key": "triage-pr-633"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 634,
+    "author": null,
+    "key": "triage-pr-634"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 635,
+    "author": null,
+    "key": "triage-pr-635"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 637,
+    "author": null,
+    "key": "triage-pr-637"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 639,
+    "author": null,
+    "key": "triage-pr-639"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 641,
+    "author": null,
+    "key": "triage-pr-641"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 649,
+    "author": null,
+    "key": "triage-pr-649"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/VirgoStars-Ephemeris",
+    "pr": 650,
+    "author": null,
+    "key": "triage-pr-650"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 3,
+    "author": null,
+    "key": "triage-pr-3"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 13,
+    "author": null,
+    "key": "triage-pr-13"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 49,
+    "author": null,
+    "key": "triage-pr-49"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 72,
+    "author": null,
+    "key": "triage-pr-72"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 92,
+    "author": null,
+    "key": "triage-pr-92"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 109,
+    "author": null,
+    "key": "triage-pr-109"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 187,
+    "author": null,
+    "key": "triage-pr-187"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 188,
+    "author": null,
+    "key": "triage-pr-188"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 189,
+    "author": null,
+    "key": "triage-pr-189"
+   },
+   {
+    "step": "D",
+    "action": "triage",
+    "repo": "Cesare-ml/astrological-functions",
+    "pr": 191,
+    "author": null,
+    "key": "triage-pr-191"
+   }
+  ],
+  "E": [
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 1,
+    "priority": 0,
+    "key": "issue-1"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 2,
+    "priority": 0,
+    "key": "issue-2"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 3,
+    "priority": 0,
+    "key": "issue-3"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 24,
+    "priority": 1,
+    "key": "issue-24"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 28,
+    "priority": 1,
+    "key": "issue-28"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 29,
+    "priority": 1,
+    "key": "issue-29"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 30,
+    "priority": 1,
+    "key": "issue-30"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 10,
+    "priority": 3,
+    "key": "issue-10"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 11,
+    "priority": 3,
+    "key": "issue-11"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 12,
+    "priority": 3,
+    "key": "issue-12"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 13,
+    "priority": 3,
+    "key": "issue-13"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 34,
+    "priority": 3,
+    "key": "issue-34"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 35,
+    "priority": 3,
+    "key": "issue-35"
+   },
+   {
+    "step": "E",
+    "action": "develop",
+    "repo": "Cesare-ml/VirgoStars-Event-Ephemeris",
+    "issue": 38,
+    "priority": 3,
+    "key": "issue-38"
+   }
+  ],
+  "F": []
+ }
+}
